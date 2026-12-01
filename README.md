@@ -153,3 +153,9 @@ GitHub's `Build` workflow runs for pull requests and pushes to `main` using Node
 ## Verification and contributions
 
 See [contributing](CONTRIBUTING.md) for review criteria, reproducible validation, evidence standards and rollback guidance.
+
+## Reproducing the evidence gate
+
+The root package manifest exposes `npm test` (Node test runner with type stripping), `npm run typecheck`, and `npm run build`. Run `npm run check` to execute all three before reviewing an evidence or UI change.
+
+For a data refresh, record source URL, source date, evidence class, deduplication key and missing values. Compare totals only within the same definition and reporting period. Update dated README numbers only when the corresponding evidence is independently recounted; a green build does not establish data freshness.
