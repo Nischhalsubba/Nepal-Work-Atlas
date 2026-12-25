@@ -2,6 +2,10 @@
 
 Evidence-first labor-market intelligence for Nepal. The product keeps official employment structure, recovered job evidence, national-scale administrative evidence, Nepal-specific benchmarks, provenance, research gaps, and uncertainty separate instead of collapsing incompatible measures into one number.
 
+![Nepal Work Atlas](https://raw.githubusercontent.com/Nischhalsubba/Nischhalsubba/main/assets/card-nepal-work-atlas.png)
+
+**Role:** Product design & front-end implementation — Nischhal Raj Subba, Freelance Lead Product Designer · **Status:** Live demo · [Open demo](https://nepal-work-atlas.hinischalsubba.workers.dev)
+
 ## Product structure
 
 The interface has three primary workspaces:
